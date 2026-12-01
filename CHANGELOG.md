@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.5](https://github.com/AdrianTworek/go-auth/compare/v1.8.4...v1.8.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* bump github.com/labstack/echo/v4 ([8e5b79c](https://github.com/AdrianTworek/go-auth/commit/8e5b79c29bf9fc7f6c5d74c5d6d5d5c2a3aea62a))
+* bump github.com/labstack/echo/v4 from 4.16.5 to 4.16.6 in the go-minor-patch group ([ace4433](https://github.com/AdrianTworek/go-auth/commit/ace44332da0da22d19e793bec3c7a6c98c90ceb0))
+
 ## [1.8.4](https://github.com/AdrianTworek/go-auth/compare/v1.8.3...v1.8.4) (2026-11-22)
 
 
