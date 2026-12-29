@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.7](https://github.com/AdrianTworek/go-auth/compare/v1.8.6...v1.8.7) (2026-12-29)
+
+
+### Bug Fixes
+
+* bump golang.org/x/crypto ([b5353cf](https://github.com/AdrianTworek/go-auth/commit/b5353cfc690347fe0ec4ce5ef203c964dc60a41e))
+* bump golang.org/x/crypto from 0.61.0 to 0.62.0 in the go-minor-patch group ([aa4243e](https://github.com/AdrianTworek/go-auth/commit/aa4243eef98e8d6e58c914df2b486f2f8de9619e))
+
 ## [1.8.6](https://github.com/AdrianTworek/go-auth/compare/v1.8.5...v1.8.6) (2026-12-18)
 
 
