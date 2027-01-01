@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.8](https://github.com/AdrianTworek/go-auth/compare/v1.8.7...v1.8.8) (2027-01-01)
+
+
+### Bug Fixes
+
+* bump github.com/andybalholm/brotli from 1.1.0 to 1.2.7 ([f4b437f](https://github.com/AdrianTworek/go-auth/commit/f4b437f9ffa6819aedcea5fbe0051734ac427990))
+* bump github.com/andybalholm/brotli from 1.1.0 to 1.2.7 ([c5d6021](https://github.com/AdrianTworek/go-auth/commit/c5d6021d3f790421a46a8192a2a22a3bc07f38df))
+
 ## [1.8.7](https://github.com/AdrianTworek/go-auth/compare/v1.8.6...v1.8.7) (2026-12-29)
 
 
